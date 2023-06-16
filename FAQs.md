@@ -1,6 +1,6 @@
 ## Q: How does LoRaWAN work?
 
-A: An end-node device -like a sensor- sends encrypted information transmited via LoRa radio. A gateway receives the data and forwards it into another network (such as Ethernet) to a network server. The network server delivers the message to the correct end application.
+A: An end-node device -like a sensor- sends encrypted information transmitted via LoRa radio. A gateway receives the data and forwards it into another network (such as Ethernet) to a network server. The network server delivers the message to the correct end application.
 
 ## Q: Does the Lorawan network replace Wi-Fi?
 
@@ -8,7 +8,7 @@ A: No. It uses your internet connection (Wi-Fi or Ethernet) to deliver informati
 
 ## Q: Is LoRaWAN free of charge?
 
-A: LoRaWAN uses unlicensed frecuencies and no subscription is required from a telecommunication operator, so it is considered free - to an extent until after putting out the infrastructures for application.
+A: LoRaWAN uses unlicensed frequencies and no subscription is required from a telecommunication operator, so it is considered free - to an extent until after putting out the infrastructures for application.
 
 ## Q: What is a LoRaWAN node and a LoRaWAN gateway?
 
