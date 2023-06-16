@@ -15,3 +15,4 @@ A: To ensure secure communication with Beelan-LoRaWAN, consider the following pr
         Enable and configure additional security features provided by the LoRaWAN network server, such as frame counters and message integrity checks.
 Regularly update firmware and security keys to mitigate potential vulnerabilities.
 Follow best practices and guidelines provided by Beelan-LoRaWAN and the LoRaWAN network server you are using.
+
